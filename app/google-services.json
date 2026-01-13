@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "897399087976",
+    "project_id": "hci-g25",
+    "storage_bucket": "hci-g25.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:897399087976:android:371c000bd7b3b15403acdd",
+        "android_client_info": {
+          "package_name": "com.example.fittrackpro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGnhK0TE9spf78y0nsKVDMQT42TjbUqqI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
